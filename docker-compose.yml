@@ -1,0 +1,12 @@
+services:
+  qiumo-jetbrains-help:
+    build: .
+    image: qiumo-jetbrains-help:latest
+    container_name: QiuMo-Jetbrains-Help
+    environment:
+      - XBASE64_DOMAIN=mihuyo.cc
+    ports:
+      - 10768:10768
+    volumes:
+      - ./external:/app/external
+      - ./logs:/app/logs
